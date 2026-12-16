@@ -2,8 +2,8 @@
 
 Mức AI: AI-2 khi làm việc với agent (hỏi đáp, lập plan); AI-0 khi duyệt spec và plan.
 
-- Họ tên: Higa_Wateru
-- Lớp: AIDD
+- Họ tên: Nguyễn Mạnh Hùng
+- Lớp: HN-K24-CNTT1
 - Bản Antigravity (ghi như IDE hiển thị ở mục thông tin phiên bản; không thấy thì ghi "không thấy"): không thấy
 - Preset quyền đang dùng (Request Review, Auto hoặc Turbo): Request Review
 - Ngày làm: 16/12/2026
